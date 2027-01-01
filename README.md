@@ -1,6 +1,22 @@
-# uszka
-Podstawa do produkcji uszek wigilijnych
-Przetestowane na Wigilię 2026
-V0 uszka zaokrąglone nie zgodnie z projektem
-V2 uszka z większą powierzchnią na farsz
-Wydrukowana na Bambu Lab H2S, dysza 0,4 mm; powierzchnia rozcinająca uszka za gruba. Sugeruje drukować mniejszą dyszą.
+# Uszka 🥟
+
+Podstawa (forma) do produkcji tradycyjnych uszek wigilijnych.
+
+## O projekcie
+
+Inspiracją do powstania projektu były uszka, jakie przygotowywała moja babcia, Maria Mika. Są one bardzo małe (bok uszka ma zaledwie **40 mm**), przez co ich ręczne lepienie tradycyjną metodą jest trudne i czasochłonne.
+
+* **Oprogramowanie CAD:** SolidCraft
+* **Status:** Przetestowane w boju na Wigilię 2026 ✅
+
+## Historia wersji
+
+* **V0** – pierwsza iteracja; uszka wychodziły zaokrąglone, niezgodnie z założeniami projektu.
+* **V2** – zoptymalizowana geometria z większą powierzchnią na farsz.
+
+## Wskazówki do druku 3D
+
+* **Drukarka testowa:** Bambu Lab H2S
+* **Dysza testowa:** 0,4 mm
+
+> **Uwaga dotycząca krawędzi tnącej:** Przy użyciu dyszy 0,4 mm powierzchnia rozcinająca uszka wychodzi nieco za gruba. Dla uzyskania ostrzejszej krawędzi i lepszego odcinania ciasta **sugeruję druk mniejszą dyszą** (np. 0,2 mm).
