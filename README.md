@@ -23,6 +23,7 @@ Inspiracją do powstania projektu były uszka, jakie przygotowywała moja babcia
 
 ## Galeria
 
-![Gotowe uszka 1](UszkaGotowe.png)
-![Gotowe uszka 2](UszkaGotowe2.png)
-![Gotowe uszka 3](UszkaGotowe3.png)
+| | | |
+|:---:|:---:|:---:|
+| ![Gotowe uszka 1](UszkaGotowe.png) | ![Gotowe uszka 2](UszkaGotowe2.png) | ![Gotowe uszka 3](UszkaGotowe3.png) |
+
